@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예배 송출 소개</title>
+<meta name="claude:search" content="무료 예배 자막기 프로그램을 소개하는 페이지입니다. SNS에 그대로 붙여 넣을 수 있는 소개 글 세 가지와 복사 단추, 기능과 사양표, 실제 출력 화면 예시가 있습니다. 교회 프로젝터·방송용 성경·찬송 자막 소프트웨어 홍보 페이지입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1320);--ink:light-dark(#111827,#e8ebf2);--sub:light-dark(#525b6e,#9aa3b5);--line:light-dark(#e4e7ee,#252c3d);--soft:light-dark(#f3f5f9,#161c2b);--live:#e5484d;--night:#0e1320}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Malgun Gothic",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.08;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.15;margin:0 0 8px;font-weight:800;letter-spacing:-.01em}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:8px 0}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--sub);max-width:42em}
+.hero{background:var(--night);color:#eef1f7}
+.hero .lead{color:#b6bfd2}
+.top{display:flex;gap:16px;align-items:center;margin-bottom:26px}
+.top img{width:56px;height:56px}
+.top b{font-size:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 30px}
+.chips span{border:1px solid #33405e;border-radius:99px;padding:4px 12px;font-size:14px;color:#d7dceb}
+.chips span.on{background:var(--live);border-color:var(--live);color:#fff;font-weight:700}
+.shot{border-radius:12px;overflow:hidden;box-shadow:0 18px 60px rgba(0,0,0,.5);border:1px solid #2a3350}
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:2}
+nav a{color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:500;white-space:nowrap;flex:none}
+nav a:hover{background:var(--soft)}
+@media(max-width:900px){nav.scroll{position:static}}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-top:22px}
+.post{border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;background:var(--bg)}
+.post header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.post header small{color:var(--sub);font-size:13px}
+.post pre{margin:0;padding:16px;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;font:15px/1.7 "Noto Sans KR","Malgun Gothic",sans-serif;flex:1}
+button{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 16px;border-radius:8px;border:0;background:var(--live);color:#fff;cursor:pointer;white-space:nowrap}
+button:focus-visible,a:focus-visible{outline:3px solid #6aa0ff;outline-offset:2px}
+button.done{background:#2f7d4a}
+.note{font-size:14px;color:var(--sub);margin-top:14px}
+.soft{background:var(--soft)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:26px 32px;margin-top:26px}
+.feat div{border-top:3px solid var(--live);padding-top:12px}
+.feat p{color:var(--sub);margin:0}
+.outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:22px}
+.outs figure{margin:0}
+.outs img{border-radius:8px;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--sub);margin-top:6px}
+.wrap{overflow-x:auto;margin-top:20px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{width:9em;color:var(--sub);font-weight:500}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:22px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.two figure{margin:0}
+.two img{border-radius:10px;border:1px solid var(--line)}
+footer{color:var(--sub);font-size:14px}
+@media(max-width:600px){table{font-size:14px}th{width:7em}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+  <div class="in">
+    <div class="top"><img src="img/icon.png" alt=""><b>예배 송출</b></div>
+    <h1>설교 중 갑자기 요청한 구절도<br>3초 안에 화면으로</h1>
+    <p class="lead">성경 구절과 찬송가를 검색해서 바로 띄우고, 예배 순서대로 PPT·이미지·동영상을 내보내는 무료 예배 자막기입니다. 프로젝터 전체 화면, 하단 자막, 크로마·루마키, NDI 방송까지 한 프로그램으로 합니다.</p>
+    <div class="chips"><span class="on">무료</span><span>Windows 10 · 11</span><span>성경 · 찬송 즉시 검색</span><span>PPT · 이미지 · 동영상</span><span>크로마키 · 루마키</span><span>NDI 출력</span></div>
+    <div class="shot"><img src="img/main.jpg" alt="예배 송출 조작 화면: 왼쪽 예배 순서, 가운데 슬라이드, 오른쪽 미리보기와 송출 화면"></div>
+  </div>
+</section>
+
+<nav class="scroll"><a href="#posts">SNS 소개 글</a><a href="#features">주요 기능</a><a href="#outputs">출력 화면</a><a href="#spec">사양</a></nav>
+
+<section class="band" id="posts">
+  <div class="in">
+    <h2>SNS에 올릴 소개 글</h2>
+    <p class="lead">올릴 곳에 맞는 글을 골라 복사하세요. 다운로드 링크 자리만 바꿔 넣으면 됩니다.</p>
+    <div class="posts" id="postList"></div>
+    <p class="note">사진은 위 조작 화면과 아래 출력 화면 예시(전체 화면 · 하단 자막 · 크로마키)를 함께 올리면 좋습니다.</p>
+  </div>
+</section>
+
+<section class="band soft" id="features">
+  <div class="in">
+    <h2>예배 현장에서 겪은 상황을 그대로 담았습니다</h2>
+    <div class="feat" id="featList"></div>
+  </div>
+</section>
+
+<section class="band" id="outputs">
+  <div class="in">
+    <h2>한 번 입력하면 화면 모양은 상황에 맞게</h2>
+    <p class="lead">같은 본문을 프로젝터는 전체 화면으로, 방송은 하단 자막으로 따로 나눠 보낼 수 있습니다. 글자는 화면에 맞춰 잘리지 않게 자동으로 나뉩니다.</p>
+    <div class="outs"><figure><img src="img/full.jpg" alt="전체 화면: 본당 프로젝터"><figcaption>전체 화면: 본당 프로젝터</figcaption></figure><figure><img src="img/lower.jpg" alt="하단 자막"><figcaption>하단 자막</figcaption></figure><figure><img src="img/chroma.jpg" alt="크로마키 (초록 배경)"><figcaption>크로마키 (초록 배경)</figcaption></figure><figure><img src="img/luma.jpg" alt="루미넌스키 (검정 배경)"><figcaption>루미넌스키 (검정 배경)</figcaption></figure></div>
+    <div class="two">
+      <figure><img src="img/bible.jpg" alt="성경 선택 창"><figcaption>성경 선택 창: 역본 → 책 → 장 → 절, 클릭하면 바로 송출</figcaption></figure>
+      <figure><img src="img/hymn.jpg" alt="찬송 선택 창"><figcaption>찬송 선택 창: 번호·제목·가사로 찾고 부를 절만 체크</figcaption></figure>
+    </div>
+    <p class="note">예시 화면은 퍼블릭 도메인 샘플(KJV, Amazing Grace)입니다.</p>
+  </div>
+</section>
+
+<section class="band soft" id="spec">
+  <div class="in">
+    <h2>사양</h2>
+    <div class="wrap"><table id="specTable"></table></div>
+  </div>
+</section>
+
+<section class="band">
+  <footer class="in">예배 송출 1.0.0 · 성경 역본과 찬송가 가사는 저작권이 있으므로 프로그램에 들어 있지 않습니다. 교회가 사용 허락을 받은 데이터 파일을 연결해서 쓰세요.</footer>
+</section>
+
+<script>
+{
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const posts = [
+  { name: '페이스북 · 블로그', hint: '긴 글', text:
+`🎬 무료 예배 자막기 "예배 송출"을 나눕니다
+
+예배 중에 설교자께서 갑자기 성경 구절이나 찬송가를 요청하실 때, 미리 PPT로 만들어 두지 않았다면 당황스러웠던 경험 있으시죠?
+
+방송·영상 사역을 하면서 겪었던 상황들을 하나씩 녹여서 만든 프로그램입니다.
+
+✔ 성경 구절·찬송가 즉시 검색 → 바로 송출
+  "요 3:16", "시 23", "찬 305" 입력 후 Ctrl+Enter
+✔ 전체 화면 또는 하단 자막으로 표시, 글자가 잘리지 않게 자동 분할
+✔ 예배 순서대로 PPT·이미지·동영상을 미리 넣어 두고 한 장씩 넘기기
+✔ 루미넌스키 · 크로마키 배경 지원 (영상 스위처 자막용)
+✔ NDI 출력: OBS·vMix로 투명 배경 자막 송출
+✔ 프로젝터와 방송 자막을 서로 다르게 나눠서 출력
+✔ 예배 순서 저장 · 자동 저장 · 다른 PC로 옮기기
+
+유료 자막기를 따로 갖추기 어려운 작은 교회, 선교단체, 청년부·수련회에서 쓰시면 좋겠습니다.
+
+💻 Windows 10/11 · 설치 파일 하나 · 관리자 권한 불필요
+📖 성경·찬송 데이터는 저작권 때문에 들어 있지 않습니다. 교회에서 쓰시는 성경 파일(SQLite)과 찬송가 텍스트를 연결해서 쓰시면 됩니다.
+
+다운로드 ▶ (링크)
+
+써 보시고 필요한 기능이나 불편한 점을 댓글로 알려 주세요. 계속 다듬어 가겠습니다 🙏
+
+#예배자막기 #교회방송 #미디어사역 #예배PPT #교회영상팀 #NDI #크로마키` },
+  { name: '인스타그램 · 스레드', hint: '짧은 글', text:
+`설교 중 갑자기 요청한 구절도 3초 안에 화면으로 ⏱
+
+무료 예배 자막기 "예배 송출"
+
+📖 성경·찬송 즉시 검색 → 바로 송출
+🖥 전체 화면 / 하단 자막 자동 맞춤
+🎞 PPT·이미지·동영상 순서대로
+🟩 크로마키 · 루마키 · NDI 출력
+
+유료 자막기가 부담스러운 교회·선교단체에 나눕니다.
+Windows 10/11 · 무료
+
+다운로드는 프로필 링크 🔗
+필요한 기능 댓글로 알려 주세요 🙏
+
+#예배자막기 #교회방송 #미디어사역 #교회영상팀 #찬양팀 #예배` },
+  { name: '카톡 · 단톡방', hint: '아주 짧게', text:
+`[무료 예배 자막기 나눔]
+설교 중 갑자기 요청하시는 성경 구절·찬송가를 바로 검색해서 프로젝터나 방송 자막으로 띄우는 프로그램을 만들었습니다.
+
+· 성경·찬송 검색 후 즉시 송출 (전체 화면/하단 자막)
+· PPT·이미지·동영상 순서대로 송출
+· 크로마키·루마키·NDI 지원
+· Windows 10/11, 무료
+
+다운로드: (링크)
+써 보시고 의견 주시면 감사하겠습니다!` }
+];
+document.getElementById('postList').innerHTML = posts.map((p, i) =>
+  `<article class="post"><header><div><h3>${p.name}</h3><small>${p.hint} · ${p.text.length}자</small></div><button type="button" id="copy${i}" data-i="${i}">복사</button></header><pre>${esc(p.text)}</pre></article>`).join('');
+document.getElementById('postList').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  try { await navigator.clipboard.writeText(posts[b.dataset.i].text); b.textContent = '복사됨'; b.classList.add('done'); }
+  catch { b.textContent = '글을 직접 선택해 복사하세요'; }
+  setTimeout(() => { b.textContent = '복사'; b.classList.remove('done'); }, 2500);
+});
+
+const feats = [
+  ['갑자기 요청한 구절·찬송', '검색창에 "요 3:16-18", "시 23", "찬 305"를 입력하고 Ctrl+Enter. 순서에 들어가면서 바로 송출됩니다.'],
+  ['글자가 잘리지 않게', '화면 해상도와 여백에 맞춰 슬라이드를 자동으로 나눕니다. 글자 크기를 일정하게 유지하는 옵션, 한 절씩 표시 옵션.'],
+  ['예배 순서대로', 'PPT(슬라이드를 이미지로 변환), 사진, 동영상, 광고 텍스트를 순서에 넣고 리모컨이나 키보드로 넘깁니다.'],
+  ['미리보기 후 송출', '클릭한 슬라이드는 먼저 미리보기에. 혼자 운영할 때는 "클릭하면 바로 송출"을 켜면 됩니다.'],
+  ['방송 자막 (키)', '크로마키(초록·파랑 단색), 루미넌스키(검정) 배경으로 영상 스위처에서 자막만 얹습니다.'],
+  ['NDI 출력', 'OBS·vMix 등으로 투명 배경 자막을 네트워크로 보냅니다. 프로젝터와 따로 하단 자막·한 절씩으로 나눕니다.'],
+  ['검정 · 로고 · 글자 지우기', 'B, L, C 한 키로. 설교 중 화면 끄기, 대기 화면, 간주 중 글자만 숨기기.'],
+  ['순서 저장과 자동 복구', '자동 저장으로 프로그램이 꺼져도 다시 켜면 그대로. 미디어까지 한 파일(.wsz)로 묶어 교회 PC로 옮기기.'],
+  ['쉬운 설치', '설치 파일 하나, 관리자 권한 불필요. USB에서 바로 쓰는 휴대용 zip도 있습니다. F1을 누르면 설명서가 열립니다.']
+];
+document.getElementById('featList').innerHTML = feats.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const spec = [
+  ['운영체제', 'Windows 10 · 11 (64비트)'],
+  ['설치', '설치 파일 약 59MB, 관리자 권한 불필요 · 휴대용 zip 제공 · 설정 → 앱에서 제거'],
+  ['필요한 구성', 'Microsoft Edge WebView2 런타임 (Windows 11 기본 포함)'],
+  ['화면 출력', '보조 모니터(프로젝터·TV) 자동 전체 화면, 모니터 직접 선택 · 1920×1080 기준, 해상도에 맞춰 자동 배치'],
+  ['레이아웃', '전체 화면 / 하단 자막 · 상·하단 여백 · 글자 크기 · 한 절씩 표시 · 배경 이미지'],
+  ['키 배경', '크로마키 #00B140 · #00FF00 · #0047BB, 루미넌스키(검정)'],
+  ['NDI', 'NDI 6 출력 (NDI Tools 또는 Runtime 별도 설치) · 투명 배경 · 레이아웃과 페이지를 프로젝터와 따로'],
+  ['성경 데이터', 'SQLite 성경 파일(.bdb · .sqlite · .db), JSON · 여러 역본 전환 · 데이터는 포함되지 않음 (샘플만)'],
+  ['찬송 데이터', '곡별 텍스트 파일 폴더(001.txt …, 절·후렴 자동 인식), JSON · 부를 절 선택'],
+  ['미디어', 'PPT·PPTX (PowerPoint 설치 필요, 슬라이드를 이미지로 변환) · JPG·PNG 등 이미지 · MP4·WebM 동영상'],
+  ['예배 순서', '.json 저장, 미디어 포함 .wsz 패키지 · 자동 저장 · 최근 10개 · 끌어 놓기 · 항목 편집'],
+  ['조작', '키보드·프레젠터 리모컨 (→ PgDn 다음, ← PgUp 이전, Enter 송출, B 검정, L 로고, C 글자 지움, Esc 해제)'],
+  ['가격', '무료']
+];
+document.getElementById('specTable').innerHTML = spec.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
